@@ -1,0 +1,6 @@
+ID;nombre;precio;cantidadStock;descripcion;proveedor_ID
+2ee592cc-7f4b-4470-a0f4-32ad6690c27a;Paracetamol;800.00;10;Analgésico y antipirético utilizado para tratar el dolor y la fiebre.;2ee592cc-7f4b-4470-a0f4-32ad6690c27a
+8c6f3c5f-3cb3-4ab5-a67d-e8528b3590e8;Ibuprofeno;600.00;25;Antiinflamatorio no esteroideo utilizado para aliviar el dolor y la inflamación.;8c6f3c5f-3cb3-4ab5-a67d-e8528b3590e8
+4042ebb4-d60f-4810-9034-9605b1509b46;Amoxicilina;150.00;50;Antibiótico utilizado para tratar diversas infecciones bacterianas.;4042ebb4-d60f-4810-9034-9605b1509b46
+4cb39e49-22ec-40eb-bcd0-47060a2f311d;Loratadina;300.00;15;Antihistamínico utilizado para aliviar los síntomas de alergia.;4cb39e49-22ec-40eb-bcd0-47060a2f311d
+7da15eed-31c6-4152-8691-f53a2beedb5e;Omeprazol;100.00;30;Inhibidor de la bomba de protones utilizado para tratar el reflujo gastroesofágico.;7da15eed-31c6-4152-8691-f53a2beedb5e
